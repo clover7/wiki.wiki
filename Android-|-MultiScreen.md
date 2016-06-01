@@ -42,3 +42,7 @@ drawable 폴더를 읽는 순서
  Related
 http://leipiel.tistory.com/7
 http://solarisailab.com/?p=179 
+
+
+sketch : 디자인 시 사용 https://www.sketchapp.com 
+zeplin : sketch로 작성한 디자인(웹/앱 디자인) 을  zaplin을 사용하여 공유  https://zeplin.io
