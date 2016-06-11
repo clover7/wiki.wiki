@@ -1,6 +1,8 @@
 
 angular
 ionic : ui framework
+IONIC
+http://ionic.io/
 
 IONIC의 기본 router
 * ui-router  
