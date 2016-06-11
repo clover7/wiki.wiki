@@ -1,0 +1,10 @@
+
+angular
+ionic : ui framework
+
+IONIC의 기본 router
+* ui-router  
+1. state : 상태 안에 상태.. 중첩 가능..  tab메뉴에서 사용. 
+2. 다중 view 사용 
+ - 기본 router : include 를 사용.
+ - 
