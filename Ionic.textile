@@ -18,11 +18,15 @@ apache cordova : opensource
 
 IONIC : 외부ui (angular) + 내부적접근 (CORDOVA를 내부적으로 사용하고 있음.)
 
-1. android sdk, java
-2. node.js
+1. android sdk, java install
+2. node install (node -v)
 3. npm install -g cordova ionic
-4. app 보는 방법  (웹서버, 폰, ionic view) 
-
+4. app 보는 방법  (웹서버, 폰, ionic view)  
 내부기능 : ionic viewer app 
 http://view.ionic.io/ 
 (https://itunes.apple.com/us/app/ionic-view/id849930087?ls=1&mt=8)
+
+* ionic lab (ui 작업) : http://lab.ionic.io/
+
+=> project 
+www > index.html 파일
