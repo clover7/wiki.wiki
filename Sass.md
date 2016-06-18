@@ -22,7 +22,9 @@ Successful sass build
 Ionic setup complete
 ㅎㅎㅎㅎㅎㅎ-MacBook-Pro-2:aloha ㅎㅎㅎㅎㅎㅎ$ 
 --------------------------------------------------------------------------------------------------------------
-
-
---> scss> ionic.app.scss 를 변경하면 
+--> scss> ***ionic.app.scss 를 변경*** 하면 항상 요것만 바꾼다 (lib>scss> 파일들을 참고, _variables.scss 에 변수들이 다 있음)
 --> css > ionic.app.css, ionic.app.min.css 가 변한다. 
+
+
+e.g. font change 
+scss > ionic.app.scss
