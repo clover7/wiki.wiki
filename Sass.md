@@ -23,5 +23,6 @@ Ionic setup complete
 ㅎㅎㅎㅎㅎㅎ-MacBook-Pro-2:aloha ㅎㅎㅎㅎㅎㅎ$ 
 --------------------------------------------------------------------------------------------------------------
 
+
 --> scss> ionic.app.scss 를 변경하면 
 --> css > ionic.app.css, ionic.app.min.css 가 변한다. 
