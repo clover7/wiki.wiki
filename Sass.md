@@ -6,7 +6,7 @@ http://sass-lang.com/
 gulp : sass를 활성화 시켜주는 것. 배포같은 것.... (찾아보자..ㅜㅜ ㅜㅜㅜ )
 2. ionic setup sass
 
-
+--------------------------------------------------------------------------------------------------------------
 Successful npm install
 Updated /Users/ㅎㅎㅎㅎㅎㅎ/Documents/Source/aloha/www/index.html <link href> references to sass compiled css
 
@@ -21,7 +21,7 @@ Ionic project ready to use Sass!
 Successful sass build
 Ionic setup complete
 ㅎㅎㅎㅎㅎㅎ-MacBook-Pro-2:aloha ㅎㅎㅎㅎㅎㅎ$ 
-
+--------------------------------------------------------------------------------------------------------------
 
 --> scss> ionic.app.scss 를 변경하면 
 --> css > ionic.app.css, ionic.app.min.css 가 변한다. 
